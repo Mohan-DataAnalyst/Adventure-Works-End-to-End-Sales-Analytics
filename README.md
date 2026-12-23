@@ -14,7 +14,7 @@ Star-schema dimensional model built by consolidating multi-period sales records 
 Total Net Sales · Total Production Cost (COGS) · Total Profit · Year-over-Year & Quarter-over-Quarter Growth · Monthly Seasonality · Top 5 Products by Revenue · Geographic Revenue Split
 
 ## 📸 Dashboard Preview
-![Power BI Executive Dashboard](powerbi_dashboard.png)
+![Power BI Executive Dashboard](Executive%20dashboard.png)
 
 ## 🔧 Technical Workflow Across Tools
 - **MySQL (`SQL_Project_Work_Adventure_works.sql`):** Merged historical and new sales tables using `UNION ALL` into `Fact_Sales_Combined`. Engineered financial calendar columns (`ALTER TABLE`, `UPDATE`), standardized null values (`COALESCE`, `IFNULL`, `CASE WHEN`), and joined `DimProduct` and `DimCustomer` (`LEFT JOIN`) to validate revenue, COGS, and profitability.
