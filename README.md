@@ -35,6 +35,5 @@ Total Net Sales · Total Production Cost (COGS) · Total Profit · Year-over-Yea
 ## 🧰 Tools
 MySQL · Microsoft Excel (Power Query, Pivot Tables) · Power BI (DAX, Star Schema) · Tableau
 
-## 👤 Author
 ## 👤 Author & Role
 **Endala Mohan** — Collaborated on the end-to-end Adventure Works analytics workflow, contributing to SQL data consolidation and financial queries, Power BI star-schema modeling and DAX measures, Excel Pivot/Power Query reporting, and Tableau visualizations.
