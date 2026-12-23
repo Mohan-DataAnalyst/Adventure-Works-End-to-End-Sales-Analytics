@@ -26,10 +26,10 @@ Total Net Sales · Total Production Cost (COGS) · Total Profit · Year-over-Yea
 - 🌍 **Customer & Territory Insights:** Customer-level revenue aggregation and geographic sales comparison across territories.
 
 ## 📁 Files
-- `/sql`: `SQL_Project_Work_Adventure_works.sql` (schema consolidation, joins, financial calculations)
+- **SQL:** `ADVENTURE WORK PROJECT.sql` (schema consolidation, joins, financial calculations)
+- **Power BI:** `ADVENTURE WORK PROJECT.pbix` (Star Schema model, DAX measures, executive dashboard)
+- **Tableau:** `ADVENTURE WORK PROJECT.twbx` (packaged interactive Tableau workbook)
 - **Excel:** [Download Adventure Works Excel Dashboard (.xlsb)](https://drive.google.com/uc?export=download&id=1VjnYS-MidSmUU2XVp7_2S9esC6n26khn)
-- `/powerbi`: `POWER BI PROJECT_ADVENTURE WORKS.pbix` (Star Schema model, DAX measures, executive dashboard)
-- `/tableau`: `Tableau Project new.twbx` (packaged interactive Tableau workbook)
 - 🔗 **Tableau Public:** https://public.tableau.com/app/profile/mohan.endala/vizzes
 
 ## 🧰 Tools
