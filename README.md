@@ -33,7 +33,6 @@ Total Net Sales · Total Production Cost (COGS) · Total Profit · Year-over-Yea
 - **Power BI:** `ADVENTURE WORK PROJECT.pbix` (Star Schema model, DAX measures, executive dashboard)
 - **Tableau:** `ADVENTURE WORK PROJECT.twbx` (packaged interactive Tableau workbook)
 - **Excel:** [Download Adventure Works Excel Dashboard (.xlsb)](https://drive.google.com/uc?export=download&id=1VjnYS-MidSmUU2XVp7_2S9esC6n26khn)
-- 🔗 **Tableau Public:** https://public.tableau.com/app/profile/mohan.endala/vizzes
 
 ## 🧰 Tools
 MySQL · Microsoft Excel (Power Query, Pivot Tables) · Power BI (DAX, Star Schema) · Tableau
