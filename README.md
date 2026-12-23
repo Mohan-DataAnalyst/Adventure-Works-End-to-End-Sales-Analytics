@@ -27,7 +27,7 @@ Total Net Sales · Total Production Cost (COGS) · Total Profit · Year-over-Yea
 
 ## 📁 Files
 - `/sql`: `SQL_Project_Work_Adventure_works.sql` (schema consolidation, joins, financial calculations)
-- `/excel`: `ADVENTURE WORK PROJECT.xlsb` (Power Query model, Pivot Tables, interactive dashboard)
+- **Excel:** [Download Adventure Works Excel Dashboard (.xlsb)](https://drive.google.com/uc?export=download&id=1VjnYS-MidSmUU2XVp7_2S9esC6n26khn)
 - `/powerbi`: `POWER BI PROJECT_ADVENTURE WORKS.pbix` (Star Schema model, DAX measures, executive dashboard)
 - `/tableau`: `Tableau Project new.twbx` (packaged interactive Tableau workbook)
 - 🔗 **Tableau Public:** https://public.tableau.com/app/profile/mohan.endala/vizzes
